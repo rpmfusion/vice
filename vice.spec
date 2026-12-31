@@ -1,6 +1,6 @@
 Name:           vice
-Version:        3.10
-Release:        4%{?dist}
+Version:        3.11
+Release:        1%{?dist}
 Summary:        Emulator for a variety of Commodore 8bit machines
 Group:          Applications/Emulators
 License:        GPLv2+
@@ -15,9 +15,6 @@ Source6:        xvic.metainfo.xml
 Patch0:         vice-cflags-ldflags-mixup.patch
 # Open HTML docs in GTK3 version
 Patch1:         vice-gtk3-help.patch
-# Fix bug 2186 - list only one of several controllers of the exact same type
-# Backported from r45930
-Patch2:         vice-joysticks.patch
 
 BuildRequires:  gcc-c++
 BuildRequires:  automake
@@ -280,6 +277,9 @@ done
 
 
 %changelog
+* Tue Dec 29 2026 Andrea Musuruane <musuruan@gmail.com> - 3.11-1
+- New upstream release 3.11
+
 * Sun Aug 02 2026 RPM Fusion Release Engineering <leigh123linux@rpmfusion.org> - 3.10-4
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_45_Mass_Rebuild
 
